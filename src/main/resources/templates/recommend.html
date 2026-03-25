@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Recommended PG</title>
+</head>
+
+<body>
+
+<h2>Recommended PG</h2>
+
+<p id="pgName"></p>
+<p id="pgDistance"></p>
+
+<a href="/">Back to Map</a>
+
+<script>
+
+let pg = JSON.parse(localStorage.getItem("recommendedPG"));
+
+document.getElementById("pgName").innerText =
+"Name: " + pg.name;
+
+document.getElementById("pgDistance").innerText =
+"Distance: " + pg.distance.toFixed(2) + " km";
+
+</script>
+
+</body>
+</html>
